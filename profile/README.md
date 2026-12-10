@@ -25,7 +25,7 @@ SEACAR Goals:
 
 Florida has become a data-rich state due to researchers and managers providing a wealth of knowledge over the years relating to the state's environmental resources. However, environmental monitoring programs are not always well described or easily located. The [SEACAR Data Discovery Interface](https://data.florida-seacar.org/) was created to provide user-friendly, informative and interactive pages linked to the wealth of environmental data, spatial data, protocols and publications across the state.
 
-The SEACAR Data Discovery Interface provides standardized data for submerged and coastal habitats in one place and includes a mapping feature to allow users to visualize data and overlay monitoring sites to assess data gaps, opportunities and partnerships.
+The SEACAR Data Discovery Interface provides standardized data for submerged and coastal habitats in one place and includes a mapping feature to allow users to visualize data and overlay monitoring sites to assess data gaps, opportunities and partnerships. The latest [SEACAR Metadata](https://data.florida-seacar.org/static/metadataexport/SEACAR_Metadata.xlsx) contains all relevant information a user needs to use SEACAR data, including background information on data standardization procedures.
 
 ## Funding
 

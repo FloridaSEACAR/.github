@@ -40,10 +40,10 @@ The Office of Resilience and Coastal Protection oversees a total of 45 managed a
 - [SEACAR Data Discovery Interface](https://data.florida-seacar.org/)
 
 ### Dashboards
-- [Continuous WQ Dashboard](https://floridaapdata.shinyapps.io/continuous_wq/)
-- [SEACAR Habitats Dashboard](https://floridaapdata.shinyapps.io/SEACAR_Dashboard/)
+- [Continuous WQ Dashboard](https://floridaapdata-wq-optimization.share.connect.posit.cloud/)
+- [SEACAR Habitats Dashboard](https://floridaapdata-seacar-dashboard.share.connect.posit.cloud/)
 - [Big Bend Seagrasses Aquatic Preserve Dashboard](https://floridaseacar.shinyapps.io/bbsap_dashboard/)
-- [Monitoring Planning Tools - Oyster Sample Size and Site Selection Dashboard](https://floridaapdata.shinyapps.io/MonitoringPlanningTools/)
+- [Monitoring Planning Tools - Oyster Sample Size and Site Selection Dashboard](https://floridaapdata-monitoringplanningtools.share.connect.posit.cloud/)
 
 ### SEACAR Trend Analyses
 - [Draft RCP Managed Area Reports](https://floridaseacar.github.io/SEACAR_Trend_Analyses/MA%20Report%20Generation/)

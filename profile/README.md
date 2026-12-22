@@ -42,7 +42,7 @@ The Office of Resilience and Coastal Protection oversees a total of 45 managed a
 ### Dashboards
 - [Continuous WQ Dashboard](https://floridaapdata-wq-optimization.share.connect.posit.cloud/)
 - [SEACAR Habitats Dashboard](https://floridaapdata-seacar-dashboard.share.connect.posit.cloud/)
-- [Big Bend Seagrasses Aquatic Preserve Dashboard](https://floridaseacar.shinyapps.io/bbsap_dashboard/)
+- [Big Bend Seagrasses Aquatic Preserve Dashboard](https://seacar-bbsap-dashboard.share.connect.posit.cloud/)
 - [Monitoring Planning Tools - Oyster Sample Size and Site Selection Dashboard](https://floridaapdata-monitoringplanningtools.share.connect.posit.cloud/)
 
 ### SEACAR Trend Analyses
